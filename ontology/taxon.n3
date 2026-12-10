@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/hydromys-chrysogaster> a eco:MammalSpecimen ;
+    dct:title "Rakali" ;
+    dwc:scientificName "Hydromys chrysogaster" ;
+    dwc:vernacularName "Rakali" ;
+    dwc:order "Rodentia" ;
+    dwc:family "Muridae" ;
+    eco:bodyPlan "rakali" ;
+    eco:bodyLengthM "0.32"^^xsd:decimal ;
+    eco:tailLengthM "0.28"^^xsd:decimal ;
+    eco:spanM "0.16"^^xsd:decimal ;
+    eco:adultMassKg "0.8"^^xsd:decimal ;
+    eco:groundContact "paw_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/hydromys-chrysogaster#socket_paw_plant> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/hydromys-chrysogaster#socket_snout_forage> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/hydromys-chrysogaster#socket_tail_or_patagium> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/hydromys-chrysogaster#socket_gaze> .
