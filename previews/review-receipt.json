@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 191680,
-    "path": "\\\\?\\C:\\github\\eco-intent\\hydromys-chrysogaster\\dist\\hydromys-chrysogaster.10d",
+    "path": "\\/?/<workspace>/eco-intent/hydromys-chrysogaster/dist/hydromys-chrysogaster.10d",
     "sha256": "5d094e957e61a037a772c4a99a9e8abeeeb22133749dbec37c3cd64b40cc3085"
   },
   "textures": {
