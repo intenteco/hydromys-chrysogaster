@@ -19,7 +19,7 @@
       0.10086499899625778,
       -0.09290999919176102
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 26,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 12068,
     "vertex_count": 6116,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 191680,
-    "path": "\\/?/<workspace>/eco-intent/hydromys-chrysogaster/dist/hydromys-chrysogaster.10d",
-    "sha256": "5d094e957e61a037a772c4a99a9e8abeeeb22133749dbec37c3cd64b40cc3085"
+    "bytes": 1822592,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\hydromys-chrysogaster\\subd\\export\\hydromys-chrysogaster-pbr.10d",
+    "sha256": "e10f25c1cc5fcbcf4eedd7326350eb41e1d1b46968fd107b9ee970526be5fa5f"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 134780,
+      "bytes": 4785559,
       "camera_distance_applied": 0.9402144551277161,
       "camera_distance_requested": 0.9402144551277161,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "d19cf19db501058a5ca9dc7f40fc37b6ccf5e101251f87cb59baaa03a441a60a",
+      "sha256": "680888ff7d87c960033c3265be6c97339738bde20bf06c96aa3f09ea851a1baa",
       "width": 2048
     },
     {
-      "bytes": 146374,
+      "bytes": 4766100,
       "camera_distance_applied": 0.9402144551277161,
       "camera_distance_requested": 0.9402144551277161,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "3b4bb89f4cd9f55030c19bb58c86ee308c2e188feb1a9df3cc4db25f762ce788",
+      "sha256": "6dad5ec5e0840052f4efc3fce89e5c11ed2a0dbd9febf51558eb497d7fbe9e74",
       "width": 2048
     },
     {
-      "bytes": 119721,
+      "bytes": 4748128,
       "camera_distance_applied": 0.9402144551277161,
       "camera_distance_requested": 0.9402144551277161,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "8c72b27e2b059f679179b6d34d5c3c8c2447e656fb7502e63ff5d7191738eb2d",
+      "sha256": "8f4b532af24aace2a31f0bfca8500fe4a135f89a0e502271951317eb4b88e516",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-22",
-  "slug": "hydromys-chrysogaster",
-  "inspected_by_generator": false
+  ]
 }
