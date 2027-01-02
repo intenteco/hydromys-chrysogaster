@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 1.8827660083770752,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1673024,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_hydromys-chrysogaster_lkqmonj2\\hydromys-chrysogaster-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\hydromys-chrysogaster\\dist\\hydromys-chrysogaster-pbr.10d",
     "sha256": "f84bbfc1b8a699f8ed2b5a94972b3f47ae365aade047baa50ccfc3b7b3884f38"
   },
   "textures": {
     "asset_key": "outputs/hydromys-chrysogaster-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_hydromys-chrysogaster_lkqmonj2\\stage\\hydromys-chrysogaster.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\hydromys-chrysogaster\\dist\\hydromys-chrysogaster.hmc",
     "hmc_sha256": "a75bc8d97097014aa4eef43b495017f03ca5e95eb20c3c377eda749bcb243a90",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4792026,
+      "bytes": 691137,
       "camera_distance_applied": 1.8827660083770752,
       "camera_distance_requested": 1.8827660083770752,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "17ed5fd34e5ab5d2d61ec851fe2c3158873b7027df21b7d0a98eb75a1a99e2f0",
-      "width": 2048
+      "height": 768,
+      "sha256": "7a9c6d6a91c07ec58ed6290312ff0577e6125f3fbf8d92d3aa89e95f87fc840d",
+      "width": 768
     },
     {
-      "bytes": 4779686,
+      "bytes": 685109,
       "camera_distance_applied": 1.8827660083770752,
       "camera_distance_requested": 1.8827660083770752,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "b4416ecefb392525820ebf7302cf3a496e50a82b635efb7a68297bd0c74c9489",
-      "width": 2048
+      "height": 768,
+      "sha256": "22d60f14575362233cf770fa55aabc7aeb2b8abc09917d514edda28f025ca7f5",
+      "width": 768
     },
     {
-      "bytes": 4732988,
+      "bytes": 671709,
       "camera_distance_applied": 1.8827660083770752,
       "camera_distance_requested": 1.8827660083770752,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "0813fbe68c072f7436a14df93dfd5844c8b199d061540aa950998f84b8cf2a5f",
-      "width": 2048
+      "height": 768,
+      "sha256": "cb7fd7118e0c82aa4fc1751294101b40f84cc160adba822caac4ceb7f9b48e60",
+      "width": 768
     }
   ]
 }
