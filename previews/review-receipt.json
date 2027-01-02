@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1673024,
-    "path": "\\\\?\\C:\\github\\eco-intent\\hydromys-chrysogaster\\dist\\hydromys-chrysogaster-pbr.10d",
+    "path": "hydromys-chrysogaster/dist/hydromys-chrysogaster-pbr.10d",
     "sha256": "f84bbfc1b8a699f8ed2b5a94972b3f47ae365aade047baa50ccfc3b7b3884f38"
   },
   "textures": {
     "asset_key": "outputs/hydromys-chrysogaster-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\hydromys-chrysogaster\\dist\\hydromys-chrysogaster.hmc",
+    "hmc_path": "hydromys-chrysogaster/dist/hydromys-chrysogaster.hmc",
     "hmc_sha256": "a75bc8d97097014aa4eef43b495017f03ca5e95eb20c3c377eda749bcb243a90",
     "requested": 2,
     "resident": 2
